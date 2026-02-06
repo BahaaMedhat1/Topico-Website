@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Topico</title>
+    <!-- Style File -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- script file -->
+    <script defer src="./js/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="container top-nav">
+        <a href="#" class="logo">
+          <img src="img/logo-black.png" alt="page logo" />
+        </a>
+
+        <form action="" class="search-container">
+          <input type="search" placeholder="Search for Products....." />
+          <button type="submit">Search</button>
+        </form>
+
+        <div class="cart-header">
+          <div class="icon-cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="count-item">0</span>
+          </div>
+          <div class="total-price">
+            <p>My Cart:</p>
+            <p class="price-cart-head">$0</p>
+          </div>
+        </div>
+      </div>
+
+      <nav>
+        <div class="links container">
+          <ul>
+            <li class="active"><a href="">Home</a></li>
+            <li><a href="#">All Products</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+
+          <div class="login-signup">
+            <a href="#">login <i class="fa-solid fa-right-to-bracket"></i></a>
+            <a href="#">sing up <i class="fa-solid fa-user-plus"></i></a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="cart">
+      <div class="top-cart">
+        <h3>My Cart <span>(0item in cart)</span></h3>
+        <span class="close-cart"
+          ><i class="fa-regular fa-circle-xmark"></i
+        ></span>
+      </div>
+
+      <div class="items-in-cart">
+        <div class="item-cart">
+          <img src="img/product/product-1.jpg" alt="product-1" />
+
+          <div class="content">
+            <h4>Lorem ipsum dolor sit, amet consectetur</h4>
+            <p class="price-cart">$140</p>
+          </div>
+          <button class="delete-item">
+            <i class="fa-solid fa-trash-can"></i>
+          </button>
+        </div>
+        <div class="item-cart">
+          <img src="img/product/product-2.jpg" alt="product-1" />
+
+          <div class="content">
+            <h4>Lorem ipsum dolor sit, amet consectetur</h4>
+            <p class="price-cart">$140</p>
+          </div>
+          <button class="delete-item">
+            <i class="fa-solid fa-trash-can"></i>
+          </button>
+        </div>
+      </div>
+      <div class="bottom-cart">
+        <div class="total">
+          <p>Cart Sub Total</p>
+          <p class="price-cart-total">$0</p>
+        </div>
+
+        <div class="button-cart">
+          <a class="btn-cart" href="#">Proceed to checkout</a>
+          <button class="btn-cart trans-bg">Shop More</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
