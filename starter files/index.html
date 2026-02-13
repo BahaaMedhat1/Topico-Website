@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -18,6 +18,11 @@
 
     <!-- script file -->
     <script defer src="./js/main.js"></script>
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
   </head>
   <body>
     <header>
@@ -104,5 +109,54 @@
         </div>
       </div>
     </div>
+
+    <section class="slider">
+      <div class="container">
+        <div class="side-bar">
+          <h2><i class="fa-solid fa-bars"></i>Shop by Departments</h2>
+          <a href="#">All Categories</a>
+          <a href="#">Best Seller Products</a>
+          <a href="#">New Arrivals</a>
+          <a href="#">Top 10 Officers</a>
+          <a href="#">Phones & Tablet</a>
+          <a href="#">Electronics & Digits</a>
+          <a href="#">Fashion & Clothings</a>
+          <a href="#">Jewelry & Watches</a>
+          <a href="#">TV & Audio</a>
+        </div>
+
+        <!-- Swiper -->
+        <div class="slide-swp mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="img/slider-01.jpg" alt="img1" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/slider-02.jpg" alt="img2" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/slider-03.jpg" alt="img3" />
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        pagination: {
+          el: ".swiper-pagination",
+          dynamicBullets: true,
+          clickable: true,
+        },
+        autoplay: { delay: 2500 },
+        loop: true,
+      });
+    </script>
   </body>
 </html>
